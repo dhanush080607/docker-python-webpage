@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Page</title>
+    <!-- Inbuilt CSS starts here -->
+    <style>
+        /* General body styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #e9ecef;
+            color: #333;
+        }
+
+        /* Main container for the profile card */
+        .profile-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        /* Profile image styling */
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 4px solid #4CAF50;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Name and Title styling */
+        h1 {
+            font-size: 1.8rem;
+            margin: 0 0 5px 0;
+            color: #2c3e50;
+        }
+
+        .title {
+            font-size: 1rem;
+            color: #7f8c8d;
+            margin: 0 0 20px 0;
+        }
+
+        /* Description/Bio styling */
+        .bio {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+
+        /* Social links container */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: #fff;
+            background-color: #4CAF50;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: #45a049;
+        }
+    </style>
+    <!-- Inbuilt CSS ends here -->
+</head>
+<body>
+    <div class="profile-card">
+        <img src="https://www.shutterstock.com/image-vector/avatar-gender-neutral-silhouette-vector-260nw-2470054311.jpg" alt="Profile Picture" class="profile-pic">
+        <h1>Dhanush</h1>
+        <p class="title">Frontend Developer</p>
+        <p class="bio">Passionate web developer with expertise in HTML, CSS, and JavaScript. I love creating beautiful and responsive user interfaces.</p>
+        <div class="social-links">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://github.com" target="_blank">GitHub</a>
+            <a href="mailto:john.doe@example.com">Email</a>
+        </div>
+    </div>
+</body>
+</html>
+
