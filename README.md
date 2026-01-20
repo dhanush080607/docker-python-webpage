@@ -26,10 +26,10 @@ Build the Docker image:
 docker build -t docker-python-web-app .
 
 Run the container:
-docker run -d -p 8000:8000 docker-python-web-app
+docker run -d -p 9000:9000 docker-python-web-app
 
 Open in browser:
-http://localhost:8000
+http://localhost:9000
 
 ## 🧠 What I learned
 - How Python can act as a web server
